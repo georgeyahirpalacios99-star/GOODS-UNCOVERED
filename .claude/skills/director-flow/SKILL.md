@@ -88,3 +88,6 @@ CRÉDITOS RESTANTES: ___
 CARPETA: GU-007-clips (N archivos)
 NOTAS: cualquier cosa rara que George deba saber
 ```
+
+## Prompts (obligatorio)
+Antes de escribir cualquier prompt de imagen, video o voz, sigue `.claude/skills/prompts-maestros/SKILL.md`: ficha de la toma, fórmula por herramienta, bloques fijos, revisión de calidad y tabla de arreglos.

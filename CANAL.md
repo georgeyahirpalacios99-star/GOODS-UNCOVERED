@@ -19,3 +19,6 @@ Nivel de fondos de fans: 500 suscriptores (cumple al pasar 500) + 3 subidas en 9
 
 ## Miniaturas
 Formato único obligatorio: `plantillas/miniatura-mapa/LEEME.md` (mapa 3D con cara + 2 líneas blanca/amarilla + 1 foto real con etiqueta + 1 acento rojo + pin del canal).
+
+## Prompts
+Sistema único para Flow (Nano Banana / Veo 3.1), Higgsfield y ElevenLabs: `.claude/skills/prompts-maestros/SKILL.md`.

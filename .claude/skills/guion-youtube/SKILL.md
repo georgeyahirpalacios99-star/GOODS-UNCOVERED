@@ -57,3 +57,6 @@ Escribe siempre en español latino, directo, con datos concretos y sin lenguaje 
 
 ## Miniatura (formato único del canal)
 Toda miniatura se hace con `plantillas/miniatura-mapa/` siguiendo `plantillas/miniatura-mapa/LEEME.md`: mapa 3D con cara, 2 líneas de texto (blanca + amarilla), 1 foto real con etiqueta, 1 acento rojo y el pin del canal. No se usan otros estilos.
+
+## Prompts (obligatorio)
+Antes de escribir cualquier prompt de imagen, video o voz, sigue `.claude/skills/prompts-maestros/SKILL.md`: ficha de la toma, fórmula por herramienta, bloques fijos, revisión de calidad y tabla de arreglos.
