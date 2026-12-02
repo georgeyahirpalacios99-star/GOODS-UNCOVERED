@@ -170,7 +170,38 @@ const quiz = { dur: 9.5, init(p) { this.rus = p.rusia; ev(.15, 'golpe'); ev(.9, 
     if (rev) { X.save(); X.translate(W / 2, 1500); X.rotate(-.08); X.scale(kr, kr); rr(-330, -80, 660, 160, 20, VERDE); txt('¡PLUTÓN!', 0, 6, '110px Anton', '#fff', 'center', 12); X.restore(); const k2 = eo(pr(t, 7.6, .5)); X.globalAlpha = k2; txt('Tiene más superficie que Rusia', W / 2, 1700, '700 50px Barlow', '#fff'); X.globalAlpha = 1; }
     vineta(.5); grano(t); } };
 
-const ESCENAS = { fisica, escala, carrera, explicador, cinetico, quiz };
+
+// ============ G · VERSUS DE PAÍSES (serie) ============
+const versus = { dur: 11.5, init(p) { Object.assign(this, p); ev(.15, 'golpe'); ev(.45, 'golpe'); ev(.9, 'whoosh'); ev(1.1, 'whoosh'); for (const x of [4, 5, 6]) ev(x, 'tic3'); ev(7, 'whoosh'); ev(7.7, 'boom'); ev(7.75, 'ding'); ev(9.6, 'pop'); },
+  camino(f, s, cx, cy) { const mx = (f.x0 + f.x1) / 2, my = (f.y0 + f.y1) / 2; X.beginPath(); for (const pg of f.polys) pg.forEach(([x, y], i) => { const xx = cx + (x - mx) * s, yy = cy + (y - my) * s; i ? X.lineTo(xx, yy) : X.moveTo(xx, yy); }); },
+  ajuste(f, w, h) { return Math.min(w / (f.x1 - f.x0), h / (f.y1 - f.y0)); },
+  draw(t) { const g = X.createLinearGradient(0, 0, 0, H); g.addColorStop(0, '#0d1b33'); g.addColorStop(1, '#060a14'); X.fillStyle = g; X.fillRect(0, 0, W, H);
+    X.strokeStyle = 'rgba(255,255,255,.045)'; X.lineWidth = 2; for (let x = 0; x < W; x += 54) { X.beginPath(); X.moveTo(x, 0); X.lineTo(x, H); X.stroke(); } for (let y = 0; y < H; y += 54) { X.beginPath(); X.moveTo(0, y); X.lineTo(W, y); X.stroke(); }
+    slam('¿QUÉ PAÍS ES', W / 2, 175, t, .15, 96); slam('MÁS GRANDE?', W / 2, 320, t, .45, 140, AMA);
+    const V = this.v, cw = 470, ch = 700, rev = pr(t, 7, .9), kr = eio(rev), gana = V.gana;
+    const lados = [['a', this.fa, 50, -1, .9, 'fa'], ['b', this.fb, 560, 1, 1.1, 'fb']];
+    // cartas (se van al revelar)
+    for (const [k, f, x, lado, t0, fl] of lados) { if (kr >= 1) break; const c = V[k], ke = eob(pr(t, t0, .5)); X.save(); X.globalAlpha = 1 - kr; X.translate(x + (1 - ke) * lado * 700, 520 - kr * 60);
+      rr(0, 0, cw, ch, 30, '#f4f1ea'); X.fillStyle = '#d9e2ec'; X.beginPath(); X.roundRect(14, 14, cw - 28, ch - 210, 22); X.fill();
+      const sc = this.ajuste(f, cw - 80, ch - 290); X.fillStyle = k === 'a' ? '#2f6fd6' : '#d6452f'; X.strokeStyle = 'rgba(0,0,0,.35)'; X.lineWidth = 2; this.camino(f, sc, cw / 2, 14 + (ch - 210) / 2); X.fill('evenodd'); X.stroke();
+      const im = IM[fl]; if (im) { X.save(); X.beginPath(); X.arc(cw / 2, ch - 182, 32, 0, 7); X.clip(); X.drawImage(im, cw / 2 - 44, ch - 214, 88, 64); X.restore(); X.strokeStyle = NEG; X.lineWidth = 4; X.beginPath(); X.arc(cw / 2, ch - 182, 32, 0, 7); X.stroke(); }
+      txt(c.nombre, cw / 2, ch - 92, `${c.nombre.length > 9 ? 70 : 86}px Anton`, NEG); if (c.nota) txt(c.nota, cw / 2, ch - 36, '700 32px Barlow', '#555'); X.restore(); }
+    if (t > 1.3 && t < 7) { const k = eob(pr(t, 1.3, .4)); X.save(); X.translate(W / 2, 870); X.scale(k, k); X.fillStyle = NEG; X.beginPath(); X.arc(0, 0, 78, 0, 7); X.fill(); X.fillStyle = ROJO; X.beginPath(); X.arc(0, 0, 66, 0, 7); X.fill(); txt('VS', 0, 4, '70px Anton', '#fff'); X.restore(); }
+    if (t > 1.8 && t < 7) { X.globalAlpha = .6 + .4 * Math.sin(t * 6); txt('COMENTA TU RESPUESTA', W / 2, 1320, '700 52px Barlow', '#fff', 'center', 0, 6); X.globalAlpha = 1; }
+    if (t > 4 && t < 7) { const n = 3 - Math.floor(t - 4), q = (t - 4) % 1; X.save(); X.translate(W / 2, 1560); X.strokeStyle = 'rgba(255,255,255,.15)'; X.lineWidth = 22; X.beginPath(); X.arc(0, 0, 120, 0, 7); X.stroke(); X.strokeStyle = AMA; X.beginPath(); X.arc(0, 0, 120, -Math.PI / 2, -Math.PI / 2 + Math.PI * 2 * (1 - q)); X.stroke(); const k = eob(pr(q, 0, .25)); X.scale(k, k); txt(String(n), 0, 6, '150px Anton', '#fff', 'center', 14); X.restore(); }
+    // revelación: las dos siluetas encimadas A LA MISMA ESCALA (igual área)
+    if (t >= 7) { const s = Math.min(this.ajuste(this.fa, 900, 660), this.ajuste(this.fb, 900, 660)), cy = 900, kk = eo(pr(t, 7.2, .8));
+      const W_ = gana === 'a' ? this.fa : this.fb, P_ = gana === 'a' ? this.fb : this.fa;
+      X.save(); X.globalAlpha = kk; X.shadowColor = VERDE; X.shadowBlur = 40; X.fillStyle = 'rgba(43,212,125,.85)'; this.camino(W_, s * (.6 + .4 * kk), W / 2, cy); X.fill('evenodd'); X.shadowBlur = 0; X.strokeStyle = '#eafff3'; X.lineWidth = 3; X.stroke();
+      X.fillStyle = 'rgba(232,51,58,.62)'; this.camino(P_, s * (.6 + .4 * kk), W / 2, cy); X.fill('evenodd'); X.strokeStyle = '#fff'; X.lineWidth = 3; X.setLineDash([10, 8]); X.stroke(); X.setLineDash([]); X.restore();
+      txt('A ESCALA REAL', W / 2, 520, '700 40px Barlow', 'rgba(255,255,255,.75)', 'center', 0, 10);
+      const kb = eob(pr(t, 7.7, .4)), gN = V[gana].nombre; X.save(); X.translate(W / 2, 1330); X.rotate(-.05); X.scale(kb, kb); X.font = '104px Anton'; const bw = X.measureText('¡' + gN + '!').width + 90; rr(-bw / 2, -78, bw, 156, 20, VERDE); txt('¡' + gN + '!', 0, 6, '104px Anton', '#fff', 'center', 12); X.restore();
+      const kn = eo(pr(t, 8.3, .6)); X.globalAlpha = kn; const fmt = n => n.toLocaleString('es-MX').replace(/,/g, ' ');
+      for (const [k, y] of [[gana, 1500], [gana === 'a' ? 'b' : 'a', 1575]]) { const c = V[k]; txt(`${c.nombre}${c.nota ? ' (' + c.nota + ')' : ''}: ${fmt(c.km2)} km²`, W / 2, y, `700 ${k === gana ? 48 : 42}px Barlow`, k === gana ? VERDE : '#ff8a8a'); }
+      X.globalAlpha = 1; const kd = eo(pr(t, 9.6, .5)); X.globalAlpha = kd; txt(V.dato, W / 2, 1700, '700 40px Barlow', '#fff'); txt('SÍGUEME PARA EL PRÓXIMO DUELO', W / 2, 1790, '52px Anton', AMA, 'center', 8); X.globalAlpha = 1; }
+    vineta(.45); grano(t); } };
+
+const ESCENAS = { fisica, escala, carrera, explicador, cinetico, quiz, versus };
 async function iniciar(nombre, params, imgs) { OV = document.getElementById('ov'); X = OV.getContext('2d'); GL = document.getElementById('gl'); EV = [];
   for (const [k, v] of Object.entries(imgs || {})) IM[k] = await new Promise(r => { const i = new Image(); i.onload = () => r(i); i.onerror = () => r(null); i.src = v; });
   ESC = ESCENAS[nombre]; ESC.init(params || {}); return { dur: ESC.dur, eventos: EV }; }
