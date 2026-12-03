@@ -1,0 +1,52 @@
+# Serie "Tamaño real" · 4 Shorts listos
+
+Formato: país grande con su bandera sobre mapa satelital real (NASA) + copias del país pequeño **a escala real** (proyección de igual área), contador y un final absurdo que hace que el video se repita solo. 11 s, sin voz, con música y efectos sin derechos.
+
+**Para los 4:**
+- Contenido alterado: **No** (mapa real de la NASA y animación con datos).
+- Categoría: Educación · No es para niños · Video relacionado: el video largo más reciente.
+- Comentario fijado:
+```
+¿Qué país comparo en la próxima parte? Escríbelo 👇
+```
+- Créditos (al final de cada descripción):
+```
+Mapa: NASA Blue Marble Next Generation con topografía y batimetría (dominio público). Siluetas: Natural Earth (dominio público). Superficies: CIA World Factbook e INE.
+```
+
+## tamano-01
+**Título:** `¿Cuántas ESPAÑAS caben en tu país? 🤯 (el último es absurdo) #shorts`
+**Descripción:**
+```
+México, Argentina, Colombia… ¿cuántas Españas caben en cada uno? Todas a escala real. Y el último te va a explotar la cabeza: en Brasil caben 19 millones de Vaticanos.
+#mapas #geografia #españa #mexico #argentina #curiosidades
+```
+
+## tamano-02
+**Título:** `¿Cuántas GUATEMALAS caben en México? 🇲🇽 Tamaño real #shorts`
+**Descripción:**
+```
+1 México = 18 Guatemalas. 1 Colombia = 54 El Salvador. 1 Perú = 25 Costa Ricas. Y Rusia… mira el final.
+#mapas #geografia #guatemala #elsalvador #costarica #curiosidades
+```
+
+## tamano-03
+**Título:** `Europa es más PEQUEÑA de lo que crees 😳 Tamaño real #shorts`
+**Descripción:**
+```
+En México caben 5,5 Alemanias, en Argentina 11 Reinos Unidos y en Brasil 28 Italias. ¿Y Mónaco en Canadá? Casi 5 millones de veces.
+#mapas #geografia #europa #alemania #italia #curiosidades
+```
+
+## tamano-04
+**Título:** `¿Cuántos MÉXICOS caben en Estados Unidos? 🇺🇸 Tamaño real #shorts`
+**Descripción:**
+```
+Estados Unidos = 5 Méxicos, 3,5 Argentinas, 8,6 Colombias… y 22 millones de Vaticanos.
+#mapas #geografia #estadosunidos #mexico #colombia #curiosidades
+```
+
+## Etiquetas (las 4)
+```
+tamaño real, cuantos paises caben, comparacion de paises, mapas, geografia, true size, curiosidades, lo que el mapa no dice
+```

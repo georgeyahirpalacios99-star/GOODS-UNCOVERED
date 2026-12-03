@@ -1,0 +1,16 @@
+{
+ "_fuente": "Superficies totales oficiales en km²: CIA World Factbook / institutos nacionales (España: INE 505 990). Siluetas: Natural Earth 1:10m (dominio público).",
+ "km2": {"ESP": 505990, "MEX": 1964375, "ARG": 2780400, "COL": 1141748, "BRA": 8515767, "VAT": 0.44, "GTM": 108889, "SLV": 21041, "PER": 1285216, "CRI": 51100, "RUS": 17098242, "ITA": 301340, "DEU": 357022, "GBR": 243610, "CHL": 756102, "USA": 9833517, "CAN": 9984670, "MCO": 2.02},
+ "iso": {"ESP": "es", "MEX": "mx", "ARG": "ar", "COL": "co", "BRA": "br", "VAT": "va", "GTM": "gt", "SLV": "sv", "PER": "pe", "CRI": "cr", "RUS": "ru", "ITA": "it", "DEU": "de", "GBR": "gb", "CHL": "cl", "USA": "us", "CAN": "ca", "MCO": "mc"},
+ "nombre": {"ESP": "ESPAÑA", "MEX": "MÉXICO", "ARG": "ARGENTINA", "COL": "COLOMBIA", "BRA": "BRASIL", "VAT": "VATICANO", "GTM": "GUATEMALA", "SLV": "EL SALVADOR", "PER": "PERÚ", "CRI": "COSTA RICA", "RUS": "RUSIA", "ITA": "ITALIA", "DEU": "ALEMANIA", "GBR": "REINO UNIDO", "CHL": "CHILE", "USA": "EE. UU.", "CAN": "CANADÁ", "MCO": "MÓNACO"},
+ "shorts": [
+  {"id": "tamano-01", "gancho": ["¿CUÁNTAS ESPAÑAS", "CABEN EN TU PAÍS?"], "rondas": [["MEX", "ESP"], ["ARG", "ESP"], ["COL", "ESP"], ["BRA", "VAT"]],
+   "titulo": "¿Cuántas ESPAÑAS caben en tu país? 🤯 (el último es absurdo) #shorts"},
+  {"id": "tamano-02", "gancho": ["¿CUÁNTOS PAÍSES", "CABEN EN EL TUYO?"], "rondas": [["MEX", "GTM"], ["COL", "SLV"], ["PER", "CRI"], ["RUS", "SLV"]],
+   "titulo": "¿Cuántas GUATEMALAS caben en México? 🇲🇽 Tamaño real #shorts"},
+  {"id": "tamano-03", "gancho": ["EUROPA ES MÁS", "PEQUEÑA DE LO QUE CREES"], "rondas": [["MEX", "DEU"], ["ARG", "GBR"], ["BRA", "ITA"], ["CAN", "MCO"]],
+   "titulo": "Europa es más PEQUEÑA de lo que crees 😳 Tamaño real #shorts"},
+  {"id": "tamano-04", "gancho": ["¿CUÁNTOS DE TU PAÍS", "CABEN EN EE. UU.?"], "rondas": [["USA", "MEX"], ["USA", "ARG"], ["USA", "COL"], ["USA", "VAT"]],
+   "titulo": "¿Cuántos MÉXICOS caben en Estados Unidos? 🇺🇸 Tamaño real #shorts"}
+ ]
+}
