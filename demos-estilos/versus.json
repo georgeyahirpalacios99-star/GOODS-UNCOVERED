@@ -1,0 +1,114 @@
+[
+ {
+  "a": {
+   "adm": "GRL",
+   "iso": "gl",
+   "nombre": "GROENLANDIA",
+   "km2": 2166086
+  },
+  "b": {
+   "adm": "MEX",
+   "iso": "mx",
+   "nombre": "MÉXICO",
+   "km2": 1964375
+  },
+  "gana": "a",
+  "dato": "El mapa que usas agranda lo que está cerca de los polos"
+ },
+ {
+  "a": {
+   "adm": "MEX",
+   "iso": "mx",
+   "nombre": "MÉXICO",
+   "km2": 1964375
+  },
+  "b": {
+   "adm": "IDN",
+   "iso": "id",
+   "nombre": "INDONESIA",
+   "km2": 1904569
+  },
+  "gana": "a",
+  "dato": "Indonesia se ve enorme porque son 17 000 islas"
+ },
+ {
+  "a": {
+   "adm": "DEU",
+   "iso": "de",
+   "nombre": "ALEMANIA",
+   "km2": 357022
+  },
+  "b": {
+   "adm": "PRY",
+   "iso": "py",
+   "nombre": "PARAGUAY",
+   "km2": 406752
+  },
+  "gana": "b",
+  "dato": "Paraguay es más grande que Alemania"
+ },
+ {
+  "a": {
+   "adm": "COL",
+   "iso": "co",
+   "nombre": "COLOMBIA",
+   "km2": 1141748
+  },
+  "b": {
+   "adm": "PER",
+   "iso": "pe",
+   "nombre": "PERÚ",
+   "km2": 1285216
+  },
+  "gana": "b",
+  "dato": "Perú le gana a Colombia por 143 000 km²"
+ },
+ {
+  "a": {
+   "adm": "EGY",
+   "iso": "eg",
+   "nombre": "EGIPTO",
+   "km2": 1001450
+  },
+  "b": {
+   "adm": "BOL",
+   "iso": "bo",
+   "nombre": "BOLIVIA",
+   "km2": 1098581
+  },
+  "gana": "b",
+  "dato": "Bolivia es más grande que Egipto"
+ },
+ {
+  "a": {
+   "adm": "ARG",
+   "iso": "ar",
+   "nombre": "ARGENTINA",
+   "km2": 2780400
+  },
+  "b": {
+   "adm": "IND",
+   "iso": "in",
+   "nombre": "INDIA",
+   "km2": 3287263
+  },
+  "gana": "b",
+  "dato": "India es más grande, aunque en el mapa no lo parezca"
+ },
+ {
+  "a": {
+   "adm": "BRA",
+   "iso": "br",
+   "nombre": "BRASIL",
+   "km2": 8515767
+  },
+  "b": {
+   "adm": "USA",
+   "iso": "us",
+   "nombre": "EE. UU.",
+   "km2": 9833517
+  },
+  "gana": "b",
+  "dato": "Con Alaska, Estados Unidos supera a Brasil"
+ }
+]
