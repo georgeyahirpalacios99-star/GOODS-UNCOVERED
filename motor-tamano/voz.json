@@ -1,0 +1,7 @@
+{
+  "_nota": "Inicio de cada ronda (s) según la voz de ElevenLabs (transcrita con Whisper), t1 = segundo dentro de la ronda en que caen las copias; en la última ronda el boom cae en t1+1.25. fin = duración del audio.",
+  "tamano-01": {"inicios": [0, 4.36, 6.76, 9.06], "t1": [2.35, 0.7, 0.7, 0.67], "fin": 12.67},
+  "tamano-02": {"inicios": [0, 4.80, 7.98, 11.08], "t1": [2.3, 0.7, 0.7, 0.5], "fin": 14.03},
+  "tamano-03": {"inicios": [0, 5.44, 8.36, 11.20], "t1": [2.75, 0.7, 0.7, 1.23], "fin": 14.60},
+  "tamano-04": {"inicios": [0, 4.64, 7.08, 9.44], "t1": [2.7, 0.7, 0.7, 0.85], "fin": 12.59}
+}

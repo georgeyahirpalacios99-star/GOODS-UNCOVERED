@@ -35,7 +35,12 @@ G = {'whoosh': (whoosh, .5), 'golpe': (golpe, .55), 'golpe2': (golpe, .4), 'tic'
 for e in I['eventos']:
     if e['tipo'] == 'pop': put(S, e['t'], pop(e['v']), .45)
     elif e['tipo'] in G: f, g = G[e['tipo']]; put(S, e['t'], f(), g)
-mix = norm(M)[:int(dur * SR)] * .55 + norm(S)[:int(dur * SR)] * .8; mix = np.stack([mix, mix]); mix /= np.abs(mix).max() / .9
+VZ = Path(__file__).resolve().parent / 'voces' / f'voz-{sys.argv[1]}.mp3'; V = np.zeros(N)
+if VZ.exists() and '--sin-voz' not in sys.argv:  # voz al frente; la música baja cuando habla (ducking)
+    v = np.frombuffer(subprocess.run(['ffmpeg', '-v', 'error', '-i', str(VZ), '-ac', '1', '-ar', str(SR), '-f', 'f32le', '-'], capture_output=True, check=True).stdout, np.float32).astype(float)
+    put(V, 0, norm(v), 1); env = np.convolve(np.abs(V), np.ones(int(.08 * SR)) / int(.08 * SR), 'same'); duck = 1 - .55 * np.clip(env / (env.max() * .25 + 1e-9), 0, 1)
+    duck = np.convolve(duck, np.ones(int(.15 * SR)) / int(.15 * SR), 'same'); M *= duck; S *= .5 + .5 * duck
+mix = norm(M)[:int(dur * SR)] * (.4 if V.any() else .55) + norm(S)[:int(dur * SR)] * (.6 if V.any() else .8) + V[:int(dur * SR)] * 1.0; mix = np.stack([mix, mix]); mix /= np.abs(mix).max() / .9
 with wave.open(str(D / 'audio.wav'), 'w') as w: w.setnchannels(2); w.setsampwidth(2); w.setframerate(SR); w.writeframes((mix.T * 32767).astype(np.int16).tobytes())
 out = D / f'{sys.argv[1]}.mp4'
 subprocess.run(['ffmpeg', '-y', '-v', 'error', '-i', str(D / f'{sys.argv[1]}-mudo.mp4'), '-i', str(D / 'audio.wav'), '-map', '0:v', '-map', '1:a', '-c:v', 'copy', '-af', 'loudnorm=I=-14:TP=-1.5', '-ar', '48000', '-c:a', 'aac', '-b:a', '192k', '-shortest', '-movflags', '+faststart', str(out)], check=True)
