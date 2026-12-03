@@ -16,7 +16,7 @@ PASO 1 · PREPARAR FLOW
 - Crea un proyecto nuevo llamado: ABYSS-001 Bull Shark
 - Para IMÁGENES: modelo Nano Banana Pro, relación 16:9, 2 variantes por prompt.
 
-PASO 2 · IMÁGENES (en este orden; las ⭐ primero)
+PASO 2 · IMÁGENES (en este orden: primero las más importantes)
 Orden: S02, S08, S01, S03, S04, S05, S06, S07.
 Para cada una: pega el prompt, genera, revisa las 2 variantes con la LISTA DE REVISIÓN, elige la mejor y descárgala con el nombre exacto (por ejemplo S02.jpg). Si ninguna pasa, regenera 1 vez agregando al final la frase del "ARREGLO" que corresponda.
 
@@ -65,7 +65,7 @@ LISTA DE REVISIÓN (cada variante, antes de elegir)
 
 ARREGLOS (agrega UNA frase al final del prompt y regenera)
 - Salen letras o logos → "All surfaces are plain and unmarked."
-- Anatomía rara → "Anatomically accurate bull shark, single dorsal fin, natural proportions."
+- Anatomía rara → "Anatomically accurate bull shark with one tall first dorsal fin and a small second dorsal fin, natural proportions."
 - Se ve dibujo o 3D → "Candid documentary photograph, natural imperfections, real underwater footage look."
 - Video que se deforma → cambia el movimiento por "Static locked-off shot." y regenera.
 
