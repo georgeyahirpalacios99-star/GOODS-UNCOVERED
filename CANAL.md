@@ -25,3 +25,7 @@ Sistema único para Flow (Nano Banana / Veo 3.1), Higgsfield y ElevenLabs: `.cla
 
 ## Estándar de calidad
 Todo el contenido sigue `.claude/skills/productor-calidad/SKILL.md` (flujo, revisión y entrega) y `.claude/skills/prompts-maestros/SKILL.md` (prompts).
+
+## Autorización de publicación (3 dic 2026)
+George autorizó a Claude a **producir, subir y programar Shorts sin pedir aprobación de cada lote** ("Publica sin preguntarme"), vía vidIQ (canal conectado, `UCgPwt6_OJOmRXPbYr7p0eUA`). Nombre del canal confirmado: **Lo Que el Mapa No Dice**. Meta: de 500 a 5 000 suscriptores. Ritmo: 2 Shorts diarios (≈1:30 p. m. y 7:30 p. m. hora de México). Siempre públicos, "Contenido alterado" según corresponda, y respetando el estándar de `productor-calidad`.
+Lo que más funcionó (al 3 dic): "¿Y si BRASIL desapareciera? Bolivia tendría MAR" 198 mil · Canal de Panamá 47,8 mil · Fusionamos banderas Parte 1 22,4 mil · El Salvador–Haití 19,1 mil.
