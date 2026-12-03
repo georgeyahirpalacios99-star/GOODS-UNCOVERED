@@ -1,0 +1,49 @@
+# 009 · ¿De qué país es REALMENTE tu ropa? · Investigación e ideas
+
+## 1. Análisis de la referencia (solo el tema; no se copia nada)
+**"Las marcas de ropa más famosas de cada país 👕🌍"**, del canal ¿Qué Tiene?, publicado el 22-nov-2026. En 11 días llevaba **5 210 787 vistas**, 102 120 me gusta y 3 533 comentarios, a unas 13 674 vistas por hora (datos de vidIQ del 3-dic-2026).
+
+| Qué hace | Por qué funciona |
+|---|---|
+| 57 s, mapa 3D, cada país se ilumina y le caen los logos | Ritmo: un país cada 2–3 s, recompensa visual constante |
+| Fórmula fija: "[País] tiene [marca], [marca] y [marca]" | Se entiende sin pensar; el espectador espera "su" país |
+| 25 países: América → Europa → Asia → Oceanía | Recorrido con orden, sin cortes de tema |
+| Marcas que todos tienen en el clóset (Nike, Zara, H&M, Uniqlo) | Identificación inmediata ("yo traigo eso puesto") |
+| Pregunta al final en la descripción ("¿Cuál te sorprendió?") | 3 533 comentarios: la gente corrige y discute |
+
+**Lo que NO tiene** y es nuestro hueco: solo enumera. No explica **por qué**, ni **quién es el dueño**, ni **dónde se fabrica**. Eso es exactamente "lo que el mapa no dice".
+
+## 2. Tres ideas de video largo
+1. **"¿De qué país es REALMENTE tu ropa?"**: cada prenda tiene 3 nacionalidades (la de la marca, la del dueño y la de quien la cose). ✅ **Recomendada.** Engancha con el mismo deseo que la referencia ("¿de dónde es mi marca?") y le suma la sorpresa.
+2. "Las marcas 'de tu país' que en realidad son extranjeras": enfoque solo en compras y dueños. Más corto, menos visual.
+3. "El mapa de quién cose la ropa del mundo": Bangladesh, Vietnam y China. Más serio, pero pierde el gancho de las marcas.
+
+## 3. Datos verificados (fuente de cada uno)
+| Dato | Fuente |
+|---|---|
+| Nike, año fiscal 2025: 51 % de su calzado se hizo en Vietnam, 28 % en Indonesia y 17 % en China. En ropa: Vietnam 31 %, China 15 %, Camboya 15 % | [Nike 10-K FY2025](https://www.sec.gov/Archives/edgar/data/320187/000032018725000047/nke-20250531.htm) · [Nike ARS FY2025](https://www.sec.gov/Archives/edgar/data/320187/000130817925000564/nke013950-ars.pdf) · [The Investor](https://theinvestor.vn/vietnam-remains-nikes-biggest-manufacturing-hub-for-3rd-year-in-row-d16443.html) |
+| Nike compró Converse por 305 millones de dólares en efectivo (cerró el 4-sep-2003) | [Nike 10-K FY2003 / 8-K](https://www.sec.gov/Archives/edgar/data/0000320187/000032018703000023/l7_20038-k.txt) |
+| Adidas vendió Reebok a Authentic Brands Group (EE. UU.) por hasta 2 100 millones de euros; cerró el 1-mar-2022. Adidas la había comprado en 2005–2006 por unos 3 800 millones de dólares | [CNBC](https://www.cnbc.com/2021/08/12/adidas-strikes-deal-to-sell-reebok-to-authentic-brands-group.html) · [Textile World](https://www.textileworld.com/textile-world/knitting-apparel/2022/03/authentic-brands-group-finalizes-the-acquisition-of-reebok/) |
+| Fila: nace en 1911 en Biella (Italia). Desde 2007 la marca y sus filiales son de Fila Korea (Corea del Sur), que en 2011 compró Acushnet (Titleist, FootJoy) | [Wikipedia: Fila](https://en.wikipedia.org/wiki/Fila) |
+| Lacoste: 100 % de Maus Frères (familia suiza de Ginebra) desde noviembre de 2012; la operación valoró la empresa en unos 1 000 millones de euros | [FashionNetwork](https://uk.fashionnetwork.com/news/lacoste-acquired-by-switzerland-s-maus-freres,520252.html) · [Jones Day](https://www.jonesday.com/en/practices/experience/2012/11/lacoste-sold-to-maus-frres-for-1-billion-us13-billion) |
+| Gucci es de Kering y Louis Vuitton de LVMH (ambos franceses); Tommy Hilfiger y Calvin Klein son de PVH (EE. UU.) | [Deloitte, Global Powers of Luxury Goods](https://www2.deloitte.com/content/dam/Deloitte/fi/Documents/gx-global-powers-of-luxury-goods-2023.pdf) · [Fortune: PVH](https://fortune.com/company/pvh) |
+| Shein: fundada en Nankín (China) en octubre de 2008; su sede pasó a Singapur entre 2021 y 2022 (las fuentes difieren en el año) | [Wikipedia: Shein](https://en.wikipedia.org/wiki/Shein) · [Fortune 2026](https://fortune.com/2026/03/09/singapore-washing-us-china-shein-manus/) |
+| Primark: abrió en Dublín en 1969 como Penneys; en Reino Unido no podía usar ese nombre porque lo tenía JC Penney, y por eso se llama Primark fuera de Irlanda | [Wikipedia: Primark](https://en.wikipedia.org/wiki/Primark) · [Marie Claire](https://marieclaire.co.uk/news/fashion-news/primark-different-name-ireland-penneys-510800) |
+| Levi Strauss nació en Buttenheim (Baviera, Alemania) el 26-feb-1829, llegó a San Francisco en 1853 y patentó los jeans con remaches con el sastre Jacob Davis el 20-may-1873 (patente 139 121) | [Levi Strauss & Co.](https://www.levistrauss.com/2013/03/14/the-story-of-levi-strauss) · [History.com](https://www.history.com/this-day-in-history/may-20/levi-strauss-and-jacob-davis-receive-patent-for-blue-jeans) |
+| Mango: Isak Andic, nacido en Estambul en 1953, llegó a Barcelona a los 14 años y abrió la primera tienda Mango en 1984 en el Passeig de Gràcia 65 | [Mango Fashion Group](https://mangofashiongroup.com/en/our-founder/isak-andic) |
+| Desigual: fundada en 1984 por Thomas Meyer, de origen suizo (algunas fuentes dicen que nació en Alemania) | [Desigual](https://www.desigual.com/en_CA/about-us) · [Modaes](https://www.modaes.com/perfiles/thomas-meyer) |
+| Havaianas: Alpargatas (São Paulo) la lanzó en 1962, inspirada en la sandalia japonesa zori; cambió la paja de arroz por hule. "Havaianas" significa "hawaianas" | [Havaianas](https://havaianas.com/pages/our-story) · [Univ. de Illinois](https://economics.illinois.edu/system/files/inline-files/Case%20Study%20Havaianas%20and%20Internationalization%20of%20a%20Brazilian%20BRAND%20Eric%20Ordonez.pdf) |
+| Adidas y Puma: los hermanos Dassler registraron su fábrica en Herzogenaurach en 1924; tras separarse, Adi fundó Adidas (1949) y Rudolf, Puma, al otro lado del río Aurach | [adidas Group](https://www.adidas-group.com/en/magazine/innovation/adolf-dassler-the-creative-and-innovative-leader-behind-adidas) · [Wikipedia: Dassler brothers feud](https://en.wikipedia.org/wiki/Dassler_brothers_feud) |
+| Hugo Boss hizo uniformes del partido nazi y usó unos 140 trabajadores forzados y 40 prisioneros de guerra franceses; la empresa pidió perdón en 2011 tras el estudio del historiador Roman Köster | [Estudio de Hugo Boss](https://group.hugoboss.com/fileadmin/media/pdf/corporate/EN/Study_on_the_Company_s_History_Abridged_Verson_en_final.pdf) · [JTA](https://www.jta.org/2011/09/22/global/hugo-boss-apologizes-for-its-forced-labor-under-nazis) |
+| OMC 2024: China exportó 165 240 millones de dólares en ropa (29,6 % del mundo); Bangladesh, 38 480 millones (6,9 %, segundo lugar); Vietnam, 33 940 millones (tercero) | [The Daily Star](https://tds-images.thedailystar.net/business/news/bangladesh-retains-second-largest-apparel-exporter-spot-2024-3934636) · [The Financial Express](https://thefinancialexpress.com.bd/home/bangladesh-retains-second-largest-rmg-exporter-ranking) |
+| La ropa es cerca del 80 % de las exportaciones de Bangladesh | [BIDA (gobierno de Bangladesh)](https://bida.gov.bd/investment-sector/textiles-apparels) |
+| Rana Plaza (Daca, 24-abr-2013): 1 134 muertos; dentro trabajaban al menos 3 500 personas | [Wikipedia: Rana Plaza](https://en.wikipedia.org/wiki/Rana_Plaza) · [Al Jazeera](https://www.aljazeera.com/news/2023/4/24/ten-years-of-rana-plaza-how-safe-is-bangladesh-garment-industry) |
+| Inditex trabajó en 2024 con 6 615 fábricas en unos 50 países; al cierre de 2023, cerca del 48 % de sus proveedores estaban cerca (España, Portugal, Turquía y Marruecos); en 2023 Marruecos pasó a ser su principal centro de compras | [Modaes](https://www.modaes.com/empresas/el-mapa-del-sourcing-de-inditex-el-grupo-concentra-en-asia-casi-el-60-de-sus-fabricas) · [Modaes](https://www.modaes.com/empresa/mas-india-y-marruecos-menos-china-inditex-reduce-su-dependencia-del-gigante-asiatico) |
+| Zara: primera tienda en mayo de 1975, en la calle Juan Flórez de A Coruña, abierta por Amancio Ortega | [Modaes](https://www.modaes.com/empresas/cincuenta-anos-con-la-tienda-en-el-centro-como-zara-invento-la-moda) |
+| Uniqlo: Tadashi Yanai (Fast Retailing) es el hombre más rico de Japón (Forbes 2026) | [Nippon.com](https://www.nippon.com/fr/news/yjj2026031200292/) |
+| Lululemon: Vancouver, 1998, Chip Wilson. Canada Goose: Toronto, 1957, Sam Tick (como Metro Sportswear) | [Wikipedia: Lululemon](https://en.wikipedia.org/wiki/Lululemon) · [Canada Goose](https://www.canadagoose.com/ca/en/our-story) |
+| Topper: nace en 1975 como línea deportiva de Alpargatas Argentina; el nombre viene del perro del presidente de la empresa, Eduardo Oxenford; su única fábrica en Argentina está en Aguilares (Tucumán); desde 2018 la controla el empresario brasileño Carlos Wizard Martins | [El Cronista](https://www.cronista.com/apertura/empresas/la-marca-con-nombre-de-perro-que-se-hizo-famosa-con-el-tenis-y-hoy-la-maneja-un-predicador-brasileno-la-historia-de-topper) · [Wikipedia: Topper](https://en.wikipedia.org/wiki/Topper_(brand)) |
+| Flexi: fundada en 1935 en la cochera de una casa en León (Guanajuato), con 6 empleados y 300 pares por semana; se llama Flexi desde 1965. Andrea es la marca de calzado que más vende en México y Flexi la segunda | [Expansión](https://expansion.mx/empresas/2024/03/11/flex-como-una-marca-de-zapatos-comodos-sobrevive-a-la-ola-de-calzado-chino) · [Ámbito](https://www.ambito.com/mexico/economia/quien-es-el-verdadero-dueno-flexi-la-marca-calzado-mas-iconica-mexico-n6286500) |
+| Totto: Bogotá, 1987, Yonatan Bursztyn; casi 600 tiendas propias en el mundo | [Modaes](https://www.modaes.com/empresas/totto-o-como-llevar-las-mochilas-colombianas-al-mundo-entero) |
+
+**Datos que NO se usan por no estar confirmados:** el año de fundación de Andrea, la fundación de Arturo Calle y el año exacto de Puma.
