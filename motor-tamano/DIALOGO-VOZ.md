@@ -1,0 +1,62 @@
+# Diálogo (voz en off) · Serie "Tamaño real"
+
+Cada Short dura **11,3 s** y tiene 4 rondas. La voz dice **solo el dato de cada ronda, justo cuando cae**. Así refuerza lo que se ve y no lo tapa.
+
+**ElevenLabs:**
+- **Modelo:** Eleven v3.
+- **Voz:** masculina, joven, latina neutra y enérgica.
+- **Estabilidad:** Creative.
+- **Velocidad:** 1,1.
+
+Genera **1 archivo por Short** (pega el bloque completo) y nómbralo `voz-tamano-01.mp3`, etc. Los `[pause]` separan las rondas. Yo alineo cada frase a su ronda y bajo la música cuando entra la voz.
+
+| Ronda | Segundo | Qué se ve |
+|---|---|---|
+| 1 | 0,0–3,2 | Gancho + 1.ª comparación |
+| 2 | 3,2–5,9 | 2.ª comparación |
+| 3 | 5,9–8,6 | 3.ª comparación |
+| 4 | 8,6–11,3 | Final absurdo (boom) |
+
+---
+
+## tamano-01 · ¿Cuántas Españas caben en tu país?
+```
+[excited] ¿Cuántas Españas caben en tu país? México… casi cuatro. [pause] Argentina: cinco y media. [pause] Colombia: más de dos. [pause] [dramatic] ¿Y Brasil? [shouting] ¡Diecinueve MILLONES de Vaticanos!
+```
+
+## tamano-02 · ¿Cuántos países caben en el tuyo?
+```
+[excited] ¿Cuántos países caben en el tuyo? En México… dieciocho Guatemalas. [pause] Colombia: cincuenta y cuatro El Salvador. [pause] Perú: veinticinco Costa Ricas. [pause] [dramatic] ¿Y Rusia? [shouting] ¡Ochocientos trece!
+```
+
+## tamano-03 · Europa es más pequeña de lo que crees
+```
+[curious] Europa es más pequeña de lo que crees. En México… cinco Alemanias y media. [pause] Argentina: once Reinos Unidos. [pause] Brasil: veintiocho Italias. [pause] [dramatic] ¿Y Mónaco en Canadá? [shouting] ¡Casi CINCO MILLONES!
+```
+
+## tamano-04 · ¿Cuántos de tu país caben en EE. UU.?
+```
+[excited] ¿Cuántos de tu país caben en Estados Unidos? México… cinco. [pause] Argentina: tres y media. [pause] Colombia: más de ocho. [pause] [dramatic] ¿Y el Vaticano? [shouting] ¡Veintidós MILLONES!
+```
+
+---
+
+## Datos que dice la voz (verificados)
+| Short | Comparación | Cuenta | Resultado | Se dice |
+|---|---|---|---|---|
+| 01 | México / España | 1 964 375 / 505 990 | 3,88 | casi cuatro |
+| 01 | Argentina / España | 2 780 400 / 505 990 | 5,49 | cinco y media |
+| 01 | Colombia / España | 1 141 748 / 505 990 | 2,26 | más de dos |
+| 01 | Brasil / Vaticano | 8 515 767 / 0,44 | 19,4 M | diecinueve millones |
+| 02 | México / Guatemala | 1 964 375 / 108 889 | 18,0 | dieciocho |
+| 02 | Colombia / El Salvador | 1 141 748 / 21 041 | 54,3 | cincuenta y cuatro |
+| 02 | Perú / Costa Rica | 1 285 216 / 51 100 | 25,2 | veinticinco |
+| 02 | Rusia / El Salvador | 17 098 242 / 21 041 | 812,6 | ochocientos trece |
+| 03 | México / Alemania | 1 964 375 / 357 022 | 5,50 | cinco y media |
+| 03 | Argentina / Reino Unido | 2 780 400 / 243 610 | 11,4 | once |
+| 03 | Brasil / Italia | 8 515 767 / 301 340 | 28,3 | veintiocho |
+| 03 | Canadá / Mónaco | 9 984 670 / 2,02 | 4,94 M | casi cinco millones |
+| 04 | EE. UU. / México | 9 833 517 / 1 964 375 | 5,01 | cinco |
+| 04 | EE. UU. / Argentina | 9 833 517 / 2 780 400 | 3,54 | tres y media |
+| 04 | EE. UU. / Colombia | 9 833 517 / 1 141 748 | 8,61 | más de ocho |
+| 04 | EE. UU. / Vaticano | 9 833 517 / 0,44 | 22,3 M | veintidós millones |
