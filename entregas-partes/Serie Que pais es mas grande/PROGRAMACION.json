@@ -1,0 +1,10 @@
+{"canal": "UCgPwt6_OJOmRXPbYr7p0eUA",
+ "pendiente": "verificación de YouTube en vidIQ (George). Después: publicar el post del día 1 (postId 27f6756c-1303-4d1b-a957-04efa088addb, revision 4c842f34) y crear/publicar los días 2–7.",
+ "shorts": [
+  {"dia": 1, "uploadId": "0de62e28-a8f6-4d04-80c0-d75b65467742", "hora": "2026-12-03T19:30:00-06:00", "postId": "27f6756c-1303-4d1b-a957-04efa088addb"},
+  {"dia": 2, "uploadId": "8feb20b4-2492-402d-9299-f383082f4e98", "hora": "2026-12-04T19:30:00-06:00"},
+  {"dia": 3, "uploadId": "70a07644-ad60-4d37-9cec-1248e4e0f568", "hora": "2026-12-05T19:30:00-06:00"},
+  {"dia": 4, "uploadId": "2e859501-fc1e-4ff8-b21a-8614e24edc47", "hora": "2026-12-06T19:30:00-06:00"},
+  {"dia": 5, "uploadId": "b24c593a-c821-49c3-8f40-b9d9bba85147", "hora": "2026-12-07T19:30:00-06:00"},
+  {"dia": 6, "uploadId": "7c62da0b-d80f-4bfe-9e78-da662bac0337", "hora": "2026-12-08T19:30:00-06:00"},
+  {"dia": 7, "uploadId": "1e7646ba-c54b-4b11-aa7d-7befe4fd71c5", "hora": "2026-12-09T19:30:00-06:00"}]}
