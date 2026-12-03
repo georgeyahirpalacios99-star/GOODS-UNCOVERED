@@ -22,3 +22,6 @@ Formato único obligatorio: `plantillas/miniatura-mapa/LEEME.md` (mapa 3D con ca
 
 ## Prompts
 Sistema único para Flow (Nano Banana / Veo 3.1), Higgsfield y ElevenLabs: `.claude/skills/prompts-maestros/SKILL.md`.
+
+## Estándar de calidad
+Todo el contenido sigue `.claude/skills/productor-calidad/SKILL.md` (flujo, revisión y entrega) y `.claude/skills/prompts-maestros/SKILL.md` (prompts).
