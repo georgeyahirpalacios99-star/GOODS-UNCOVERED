@@ -41,6 +41,7 @@ description: Estándar de calidad y flujo de producción OBLIGATORIO para todo e
 | Duelos "¿Qué país es más grande?" | `demos-estilos/` (escena `versus`, `versus.json`) | Shorts sin voz, en serie |
 | Quiz, carrera de datos, escala 3D, explicador 2D, texto cinético, física | `demos-estilos/estilos.js` | Shorts virales de cualquier tema |
 | Órganos que hablan | `organos/` (motor 2D, voces, sonido) | Canal de salud/cuerpo humano, ES e EN |
+| Documental de océano (canal en inglés, tipo Depth Theory con identidad propia) | `oceano/00-CONCEPTO-Y-EPISODIO-1.md` | Animales marinos: medidor de profundidad, escala 3D, mapas, fichas |
 | Miniaturas formato único | `plantillas/miniatura-mapa/` | Todas las miniaturas del canal |
 | Biblioteca de Flow | `plantillas/biblioteca/` | Texturas y clips de transición |
 
