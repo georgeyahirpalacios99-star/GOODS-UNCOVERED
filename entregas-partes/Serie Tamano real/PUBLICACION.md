@@ -1,6 +1,6 @@
 # Serie "Tamaño real" · 4 Shorts listos
 
-Formato: país grande con su bandera sobre mapa satelital real (NASA) + copias del país pequeño **a escala real** (proyección de igual área), contador y un final absurdo que hace que el video se repita solo. 11 s, sin voz, con música y efectos sin derechos.
+Formato: país grande con su bandera sobre mapa satelital real (NASA) + copias del país pequeño **a escala real** (proyección de igual área), contador y un final absurdo que hace que el video se repita solo. 13–15 s, con voz (ElevenLabs), música y efectos sin derechos.
 
 **Para los 4:**
 - Contenido alterado: **No** (mapa real de la NASA y animación con datos).
