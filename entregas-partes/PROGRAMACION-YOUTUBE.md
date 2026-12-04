@@ -5,11 +5,11 @@ Horario: 2 por día, 1:30 p. m. y 7:30 p. m. (hora de México, -06:00). Canal UC
 | # | Short | Archivo / uploadId | Sale | Subido el | postId | Estado |
 |---|---|---|---|---|---|---|
 | 1 | Duelo 1 Groenlandia vs México | 0de62e28-a8f6-4d04-80c0-d75b65467742 | 2026-12-04 13:30 | 12-03 | 27f6756c-1303-4d1b-a957-04efa088addb | programado (youtu.be/77ZmTtc3VDk) |
-| 2 | tamano-01 Españas | b9bb987a-381f-49e8-a4b7-29a708f37112 | 2026-12-04 19:30 | 12-03 | 044987fd-1982-4fbe-96b9-961275ee8d3c | enviado |
-| 3 | Duelo 2 Alemania vs Paraguay | 8feb20b4-2492-402d-9299-f383082f4e98 | 2026-12-05 13:30 | 12-03 | 7748d729-f579-4ea5-b867-803694357765 | enviado |
-| 4 | tamano-02 Países en el tuyo | entregas-partes/Serie Tamano real/tamano-02.mp4 | 2026-12-05 19:30 | 12-04 | | pendiente |
-| 5 | Duelo 3 Egipto vs Bolivia | 70a07644-ad60-4d37-9cec-1248e4e0f568 | 2026-12-06 13:30 | 12-04 | | pendiente |
-| 6 | tamano-03 Europa pequeña | entregas-partes/Serie Tamano real/tamano-03.mp4 | 2026-12-06 19:30 | 12-04 | | pendiente |
+| 2 | tamano-01 Españas | b9bb987a-381f-49e8-a4b7-29a708f37112 | 2026-12-04 19:30 | 12-03 | 044987fd-1982-4fbe-96b9-961275ee8d3c | programado |
+| 3 | Duelo 2 Alemania vs Paraguay | 8feb20b4-2492-402d-9299-f383082f4e98 | 2026-12-05 13:30 | 12-03 | 7748d729-f579-4ea5-b867-803694357765 | programado |
+| 4 | tamano-02 Países en el tuyo | 174eed97-f70f-421d-a519-9eda1472a618 | 2026-12-05 19:30 | 12-04 | a6f62fb6-bf55-4b31-b0ff-2bedfa00f1e8 | programado (youtu.be/pPBCtgCs3Kg) |
+| 5 | Duelo 3 Egipto vs Bolivia | 70a07644-ad60-4d37-9cec-1248e4e0f568 | 2026-12-06 13:30 | 12-04 | 2e0cca6d-a500-44b8-b2c3-4a4c9f94ee99 | programado (youtu.be/6-92N0kxpwA) |
+| 6 | tamano-03 Europa pequeña | 74f31da4-077f-4f25-8fbf-6129d3ae3cae | 2026-12-06 19:30 | 12-04 | cc09cc15-9531-4b2c-9362-c56aeecd5b46 | programado (youtu.be/0UBBaqBpPds) |
 | 7 | Duelo 4 Colombia vs Perú | 2e859501-fc1e-4ff8-b21a-8614e24edc47 | 2026-12-07 13:30 | 12-05 | | pendiente |
 | 8 | tamano-04 Méxicos en EE. UU. | entregas-partes/Serie Tamano real/tamano-04.mp4 | 2026-12-07 19:30 | 12-05 | | pendiente |
 | 9 | Duelo 5 México vs Indonesia | b24c593a-c821-49c3-8f40-b9d9bba85147 | 2026-12-08 13:30 | 12-05 | | pendiente |
