@@ -13,7 +13,11 @@ Horario: 2 por día, 1:30 p. m. y 7:30 p. m. (hora de México, -06:00). Canal UC
 | 7 | Duelo 4 Colombia vs Perú | 2e859501-fc1e-4ff8-b21a-8614e24edc47 | 2026-12-07 13:30 | 12-05 | c31c9d90-ddc4-4493-a330-c7d04fa08de4 | programado (youtu.be/S5em76d4thM) |
 | 8 | tamano-04 Méxicos en EE. UU. | 5a4b254b-2c49-4a89-b285-a4de83f9755e | 2026-12-07 19:30 | 12-06 | ff6e8a4c-d2b9-4d62-91a5-32bf8aaeb4c9 | programado (youtu.be/Or4PHBjpyn0) |
 | 9 | Duelo 5 México vs Indonesia | b24c593a-c821-49c3-8f40-b9d9bba85147 | 2026-12-08 13:30 | 12-06 | 05cb3fe5-64b1-4924-b972-6289aacfbe78 | programado (youtu.be/hatzw_uHDec) |
-| 10 | Duelo 6 Argentina vs India | 7c62da0b-d80f-4bfe-9e78-da662bac0337 | 2026-12-08 19:30 | 12-07 | | pendiente |
-| 11 | Duelo 7 Brasil vs EE. UU. | 1e7646ba-c54b-4b11-aa7d-7befe4fd71c5 | 2026-12-09 13:30 | 12-07 | | pendiente |
+| 10 | Duelo 6 Argentina vs India | 7c62da0b-d80f-4bfe-9e78-da662bac0337 | — | — | | cancelado: reemplazado por Tamaño real |
+| 11 | Duelo 7 Brasil vs EE. UU. | 1e7646ba-c54b-4b11-aa7d-7befe4fd71c5 | — | — | | cancelado: reemplazado por Tamaño real |
+| 12 | tamano-05 Tu país en EE. UU. (30 s) | entregas-partes/Serie Tamano real/tamano-05.mp4 | lo sube George | — | — | entregado a George |
+| 13 | tamano-06 Españas en gigantes (30 s) | eccbae06-bb6c-4613-997c-402619b47a0d | 2026-12-07 16:30 | 12-07 | 4ffb35d4-d3df-4636-9cca-0886b035e27c | programado (youtu.be/4ziGCUmwVcQ) |
+| 14 | tamano-07 Honduras en México | c3fecb96-8b85-4444-a3a3-53ea9a19f0bb | 2026-12-08 19:30 | 12-07 | eb6c8e0e-542e-4099-981d-d171eebcee4b | programado (youtu.be/RlHvX0wD15U) |
+| 15 | tamano-08 Cubas en México | b0fa3e6f-706e-4b5b-9043-11be59e3f08f | 2026-12-09 13:30 | 12-07 | 81909b0a-21e6-459c-bd6c-3b67f390466e | programado (youtu.be/4nJFPPODNyM) |
 
 Textos: `entregas-partes/Serie Que pais es mas grande/PUBLICACION.md` y `entregas-partes/Serie Tamano real/PUBLICACION.md`.
