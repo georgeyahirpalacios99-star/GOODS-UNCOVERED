@@ -10,10 +10,10 @@ Horario: 2 por día, 1:30 p. m. y 7:30 p. m. (hora de México, -06:00). Canal UC
 | 4 | tamano-02 Países en el tuyo | 174eed97-f70f-421d-a519-9eda1472a618 | 2026-12-05 19:30 | 12-04 | a6f62fb6-bf55-4b31-b0ff-2bedfa00f1e8 | programado (youtu.be/pPBCtgCs3Kg) |
 | 5 | Duelo 3 Egipto vs Bolivia | 70a07644-ad60-4d37-9cec-1248e4e0f568 | 2026-12-06 13:30 | 12-04 | 2e0cca6d-a500-44b8-b2c3-4a4c9f94ee99 | programado (youtu.be/6-92N0kxpwA) |
 | 6 | tamano-03 Europa pequeña | 74f31da4-077f-4f25-8fbf-6129d3ae3cae | 2026-12-06 19:30 | 12-04 | cc09cc15-9531-4b2c-9362-c56aeecd5b46 | programado (youtu.be/0UBBaqBpPds) |
-| 7 | Duelo 4 Colombia vs Perú | 2e859501-fc1e-4ff8-b21a-8614e24edc47 | 2026-12-07 13:30 | 12-05 | | pendiente |
-| 8 | tamano-04 Méxicos en EE. UU. | entregas-partes/Serie Tamano real/tamano-04.mp4 | 2026-12-07 19:30 | 12-05 | | pendiente |
-| 9 | Duelo 5 México vs Indonesia | b24c593a-c821-49c3-8f40-b9d9bba85147 | 2026-12-08 13:30 | 12-05 | | pendiente |
-| 10 | Duelo 6 Argentina vs India | 7c62da0b-d80f-4bfe-9e78-da662bac0337 | 2026-12-08 19:30 | 12-06 | | pendiente |
-| 11 | Duelo 7 Brasil vs EE. UU. | 1e7646ba-c54b-4b11-aa7d-7befe4fd71c5 | 2026-12-09 13:30 | 12-06 | | pendiente |
+| 7 | Duelo 4 Colombia vs Perú | 2e859501-fc1e-4ff8-b21a-8614e24edc47 | 2026-12-07 13:30 | 12-05 | c31c9d90-ddc4-4493-a330-c7d04fa08de4 | programado (youtu.be/S5em76d4thM) |
+| 8 | tamano-04 Méxicos en EE. UU. | 5a4b254b-2c49-4a89-b285-a4de83f9755e | 2026-12-07 19:30 | 12-06 | ff6e8a4c-d2b9-4d62-91a5-32bf8aaeb4c9 | programado (youtu.be/Or4PHBjpyn0) |
+| 9 | Duelo 5 México vs Indonesia | b24c593a-c821-49c3-8f40-b9d9bba85147 | 2026-12-08 13:30 | 12-06 | 05cb3fe5-64b1-4924-b972-6289aacfbe78 | programado (youtu.be/hatzw_uHDec) |
+| 10 | Duelo 6 Argentina vs India | 7c62da0b-d80f-4bfe-9e78-da662bac0337 | 2026-12-08 19:30 | 12-07 | | pendiente |
+| 11 | Duelo 7 Brasil vs EE. UU. | 1e7646ba-c54b-4b11-aa7d-7befe4fd71c5 | 2026-12-09 13:30 | 12-07 | | pendiente |
 
 Textos: `entregas-partes/Serie Que pais es mas grande/PUBLICACION.md` y `entregas-partes/Serie Tamano real/PUBLICACION.md`.
