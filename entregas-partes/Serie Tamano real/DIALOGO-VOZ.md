@@ -60,3 +60,25 @@ Genera **1 archivo por Short** (pega el bloque completo) y nómbralo `voz-tamano
 | 04 | EE. UU. / Argentina | 9 833 517 / 2 780 400 | 3,54 | tres y media |
 | 04 | EE. UU. / Colombia | 9 833 517 / 1 141 748 | 8,61 | más de ocho |
 | 04 | EE. UU. / Vaticano | 9 833 517 / 0,44 | 22,3 M | veintidós millones |
+
+---
+
+# Tanda 2 · 30 segundos, 9 rondas
+
+Misma configuración (Eleven v3, la voz de los otros Shorts: Mark – Natural Conversations, estabilidad Creative, velocidad 1,1). Archivo: `voz-tamano-05.mp3` y `voz-tamano-06.mp3`. Si la toma dura más de 33 s, súbele la velocidad a 1,15.
+
+| Ronda | Segundo | Qué se ve |
+|---|---|---|
+| 1 | 0,0–3,8 | Gancho + 1.ª comparación |
+| 2–8 | 3,2 s cada una | Una comparación por ronda |
+| 9 | últimos 3,6 s | Final absurdo (boom) |
+
+## tamano-05 · ¿Cuántas veces cabe tu país en Estados Unidos?
+```
+[excited] ¿Cuántas veces cabe tu país en Estados Unidos? España… diecinueve. [pause] Venezuela: casi once. [pause] Chile: trece. [pause] Perú: casi ocho. [pause] Japón: veintiséis. [pause] Ecuador: treinta y cinco. [pause] Uruguay: cincuenta y seis. [pause] Cuba: ¡casi noventa! [pause] [dramatic] ¿Y Mónaco? [shouting] ¡Casi CINCO MILLONES!
+```
+
+## tamano-06 · ¿Cuántas Españas caben en los países gigantes?
+```
+[curious] ¿Cuántas Españas caben en los países gigantes? Groenlandia parece enorme… pero solo cuatro. [pause] India: seis y media. [pause] Australia: quince. [pause] Brasil: diecisiete. [pause] China: diecinueve. [pause] Estados Unidos: también diecinueve. [pause] Canadá: casi veinte. [pause] Rusia: ¡treinta y cuatro! [pause] [dramatic] ¿Y el Vaticano en España? [shouting] ¡Más de UN MILLÓN!
+```
