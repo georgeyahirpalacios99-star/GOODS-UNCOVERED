@@ -27,7 +27,11 @@
   "CHN": 9596960,
   "AUS": 7741220,
   "IND": 3287263,
-  "GRL": 2166086
+  "GRL": 2166086,
+  "HND": 112090,
+  "PAN": 75420,
+  "DOM": 48670,
+  "JAM": 10991
  },
  "iso": {
   "ESP": "es",
@@ -56,7 +60,11 @@
   "CHN": "cn",
   "AUS": "au",
   "IND": "in",
-  "GRL": "gl"
+  "GRL": "gl",
+  "HND": "hn",
+  "PAN": "pa",
+  "DOM": "do",
+  "JAM": "jm"
  },
  "nombre": {
   "ESP": "ESPAÑA",
@@ -85,7 +93,11 @@
   "CHN": "CHINA",
   "AUS": "AUSTRALIA",
   "IND": "INDIA",
-  "GRL": "GROENLANDIA"
+  "GRL": "GROENLANDIA",
+  "HND": "HONDURAS",
+  "PAN": "PANAMÁ",
+  "DOM": "REP. DOMINICANA",
+  "JAM": "JAMAICA"
  },
  "shorts": [
   {
@@ -327,6 +339,82 @@
     0.7
    ],
    "titulo": "¿Cuántas ESPAÑAS caben en los países GIGANTES? 🇪🇸 Tamaño real #shorts"
+  },
+  {
+   "id": "tamano-07",
+   "gancho": [
+    "¿CUÁNTAS HONDURAS",
+    "CABEN EN MÉXICO?"
+   ],
+   "rondas": [
+    [
+     "MEX",
+     "HND"
+    ],
+    [
+     "GTM",
+     "SLV"
+    ],
+    [
+     "COL",
+     "PAN"
+    ],
+    [
+     "ARG",
+     "VAT"
+    ]
+   ],
+   "dur": [
+    3.6,
+    3.2,
+    3.2,
+    3.6
+   ],
+   "t1": [
+    1.2,
+    0.7,
+    0.7,
+    0.7
+   ],
+   "titulo": "¿Cuántas HONDURAS caben en México? 🇭🇳 Tamaño real #shorts"
+  },
+  {
+   "id": "tamano-08",
+   "gancho": [
+    "¿CUÁNTAS CUBAS",
+    "CABEN EN MÉXICO?"
+   ],
+   "rondas": [
+    [
+     "MEX",
+     "CUB"
+    ],
+    [
+     "VEN",
+     "DOM"
+    ],
+    [
+     "COL",
+     "ECU"
+    ],
+    [
+     "BRA",
+     "JAM"
+    ]
+   ],
+   "dur": [
+    3.6,
+    3.2,
+    3.2,
+    3.6
+   ],
+   "t1": [
+    1.2,
+    0.7,
+    0.7,
+    0.7
+   ],
+   "titulo": "¿Cuántas CUBAS caben en México? 🇨🇺 Tamaño real #shorts"
   }
  ]
 }

@@ -76,3 +76,28 @@ Mapa: NASA Blue Marble Next Generation con topografía y batimetría (dominio p�
 ```
 
 **Ajustes (las 2):** Educación · No es para niños · Contenido alterado: **No** · etiquetas de la serie (arriba) · comentario fijado: `¿Cuántas veces cabe tu país? Escríbelo 👇`
+
+---
+
+# Tanda 3 · 13,6 s, 4 rondas (fórmula de tamano-02, el viral)
+
+## tamano-07
+**Título:** `¿Cuántas HONDURAS caben en México? 🇭🇳 Tamaño real #shorts`
+**Descripción:**
+```
+1 México = 17,5 Honduras. 1 Guatemala = 5 El Salvador. 1 Colombia = 15 Panamás. Y Argentina… mira el final.
+#mapas #geografia #honduras #elsalvador #panama #curiosidades
+
+Mapa: NASA Blue Marble Next Generation con topografía y batimetría (dominio público). Siluetas: Natural Earth (dominio público). Superficies: CIA World Factbook.
+```
+
+## tamano-08
+**Título:** `¿Cuántas CUBAS caben en México? 🇨🇺 Tamaño real #shorts`
+**Descripción:**
+```
+1 México = 17,7 Cubas. 1 Venezuela = 18,7 Repúblicas Dominicanas. 1 Colombia = 4 Ecuadores. Y Brasil… mira el final.
+#mapas #geografia #cuba #republicadominicana #venezuela #curiosidades
+
+Mapa: NASA Blue Marble Next Generation con topografía y batimetría (dominio público). Siluetas: Natural Earth (dominio público). Superficies: CIA World Factbook.
+```
+Ajustes: los mismos de la serie (Educación, no es para niños, contenido alterado: No, etiquetas de la serie). Comentario fijado: `¿Cuántas veces cabe tu país en México? Escríbelo 👇`
