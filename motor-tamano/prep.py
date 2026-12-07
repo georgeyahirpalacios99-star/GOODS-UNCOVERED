@@ -26,6 +26,7 @@ def anillos(adm):
     for r in rs:
         r = [(lo - 360 if adm == 'USA' and lo > 0 else lo + 360 if adm == 'RUS' and lo < 0 else lo, la) for lo, la in r]
         if adm == 'USA' and min(la for _, la in r) < 24: continue          # sin Hawái para el encuadre
+        if adm == 'USA' and sum(lo for lo, _ in r) / len(r) < -168: continue  # sin las Aleutianas lejanas (achicaban el encuadre)
         if adm == 'FRA' and r[0][0] < -10: continue
         if len(r) > 3: out.append(r)
     return out
@@ -106,8 +107,9 @@ for i, (A, B) in enumerate(SH['rondas']):
         n = math.floor(ratio) if modo == 'piezas' else round(ratio); n = max(1, n); pos, ctr = colocar(host, guest, n + (1 if modo == 'piezas' and ratio - n > .15 else 0), 0)
         guest = [[(round(x - ctr[0], 1), round(y - ctr[1], 1)) for x, y in p] for p in guest]
     fondo(lon_c, lat_c, s, cy).save(OUT / f'fondo{i}.jpg', quality=92)
-    texto = fmt(ratio) if modo != 'absurdo' else (f'{ratio / 1e6:,.0f} MILLONES'.replace(',', ' ') if ratio >= 1e6 else fmt(ratio))
+    texto = fmt(ratio) if modo != 'absurdo' else ((f'{ratio / 1e6:.1f}'.replace('.', ',').replace(',0', '') + ' MILLONES') if ratio >= 1e6 else fmt(ratio))
     rondas.append(dict(A=A, B=B, isoA=S['iso'][A], isoB=S['iso'][B], nomA=S['nombre'][A], nomB=S['nombre'][B], ratio=ratio, texto=texto, modo=modo,
-                       fondo=f'fondo{i}.jpg', host=host, guest=guest, pos=pos, parcial=round(ratio - math.floor(ratio), 2) if modo == 'piezas' else 0))
+                       fondo=f'fondo{i}.jpg', host=host, guest=guest, pos=pos, parcial=round(ratio - math.floor(ratio), 2) if modo == 'piezas' else 0,
+                       **({'dur': SH['dur'][i]} if 'dur' in SH else {}), **({'t1': SH['t1'][i]} if 't1' in SH else {})))
     print(A, B, modo, texto, len(pos), 'copias')
 json.dump(dict(id=SH['id'], gancho=SH['gancho'], rondas=rondas), open(OUT / 'escena.json', 'w'), ensure_ascii=False)

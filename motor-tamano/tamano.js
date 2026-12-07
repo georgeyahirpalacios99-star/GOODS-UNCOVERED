@@ -34,7 +34,7 @@ function ronda(r, t, i) { const D = durDe(r, i), bg = IM['bg' + i], z = 1.02 + .
   const kH = eob(pr(t, .15, .35)); X.save(); X.globalAlpha = cl(kH);
   txt('1', 120, 250, '150px Anton', '#fff'); mini(r.host, r.isoA, 270, 250, 150); txt(r.nomA, 270, 360, '700 34px Barlow', '#fff');
   if (t > t1 + (r.modo === 'absurdo' ? -.1 : .06)) { const k = pr(t, t1, r.modo === 'absurdo' ? 1.2 : Math.max(.6, r.pos.length * gapDe(r))), val = r.modo === 'absurdo' ? r.texto : contar(r, k), ke = eob(pr(t, t1 - .1, .3));
-    X.save(); X.translate(600, 250); X.scale(ke, ke); txt('= ' + val + (r.modo === 'absurdo' ? '' : 'x'), 0, 0, `${val.length > 9 ? 88 : 130}px Anton`, k >= 1 ? AMA : '#fff', 'center', 0); X.restore();
+    X.save(); X.translate(600, 250); X.scale(ke, ke); txt('= ' + val + (r.modo === 'absurdo' ? '' : 'x'), 0, 0, `${val.length > 11 ? 72 : val.length > 9 ? 88 : 130}px Anton`, k >= 1 ? AMA : '#fff', 'center', 0); X.restore();
     if (r.modo !== 'absurdo') mini(r.guest.length ? r.guest : r.host, r.isoB, 940, 250, 130); else mini(r.host, r.isoB, 940, 250, 0.0001);
     txt(r.nomB, r.modo === 'absurdo' ? 600 : 940, 360, '700 34px Barlow', '#fff'); }
   X.restore(); }

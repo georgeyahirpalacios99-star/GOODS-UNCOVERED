@@ -50,3 +50,29 @@ Estados Unidos = 5 Méxicos, 3,5 Argentinas, 8,6 Colombias… y 22 millones de V
 ```
 tamaño real, cuantos paises caben, comparacion de paises, mapas, geografia, true size, curiosidades, lo que el mapa no dice
 ```
+
+---
+
+# Tanda 2 · 30 segundos, 9 rondas (sin voz: texto en pantalla + música sintetizada)
+
+## tamano-05
+**Título:** `¿Cuántas veces cabe TU PAÍS en Estados Unidos? 🇺🇸 Tamaño real #shorts`
+**Descripción:**
+```
+En Estados Unidos caben 19 Españas, 11 Venezuelas, 13 Chiles, casi 8 Perús, 26 Japones, 35 Ecuadores, 56 Uruguays, 89 Cubas… y casi 5 millones de Mónacos. ¿Cuántas veces cabe el tuyo?
+#estadosunidos #mapas #geografia #españa #venezuela #curiosidades
+
+Mapa: NASA Blue Marble Next Generation con topografía y batimetría (dominio público). Siluetas: Natural Earth (dominio público). Superficies: CIA World Factbook e INE.
+```
+
+## tamano-06
+**Título:** `¿Cuántas ESPAÑAS caben en los países GIGANTES? 🇪🇸 Tamaño real #shorts`
+**Descripción:**
+```
+Groenlandia parece enorme, pero solo caben 4,3 Españas. En India 6,5, Australia 15, Brasil 17, China 19, Estados Unidos 19, Canadá 20 y Rusia 34. Y en España caben 1,1 millones de Vaticanos.
+#españa #groenlandia #mapas #geografia #rusia #curiosidades
+
+Mapa: NASA Blue Marble Next Generation con topografía y batimetría (dominio público). Siluetas: Natural Earth (dominio público). Superficies: CIA World Factbook e INE.
+```
+
+**Ajustes (las 2):** Educación · No es para niños · Contenido alterado: **No** · etiquetas de la serie (arriba) · comentario fijado: `¿Cuántas veces cabe tu país? Escríbelo 👇`
