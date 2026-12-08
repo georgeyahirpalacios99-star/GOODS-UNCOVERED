@@ -3,7 +3,7 @@ const { chromium } = require('playwright'); const fs = require('fs'), path = req
 const id = process.argv[2], args = process.argv.slice(3), prev = args.includes('--preview') ? args[args.indexOf('--preview') + 1].split(',').map(Number) : null;
 const dir = path.join(__dirname, 'salida', id), esc = JSON.parse(fs.readFileSync(path.join(dir, 'escena.json'), 'utf8')), DAT = path.join(__dirname, '..', 'motor-mapa', 'datos');
 const vz = JSON.parse(fs.readFileSync(path.join(__dirname, 'voz.json'), 'utf8'))[id], usarVoz = vz && fs.existsSync(path.join(__dirname, 'voces', `voz-${id}.mp3`)) && !args.includes('--sin-voz');
-if (usarVoz) esc.rondas.forEach((r, i) => { r.t1 = vz.t1[i]; r.dur = i < 3 ? vz.inicios[i + 1] - vz.inicios[i] : vz.fin - vz.inicios[i] + .9; });
+if (usarVoz) esc.rondas.forEach((r, i) => { r.t1 = vz.t1[i]; r.dur = i < esc.rondas.length - 1 ? vz.inicios[i + 1] - vz.inicios[i] : vz.fin - vz.inicios[i] + .9; });
 const b64 = (f, m) => `data:${m};base64,` + fs.readFileSync(f).toString('base64'); const imgs = {};
 esc.rondas.forEach((r, i) => { imgs['bg' + i] = b64(path.join(dir, r.fondo), 'image/jpeg'); for (const iso of [r.isoA, r.isoB]) imgs['f_' + iso] = b64(path.join(DAT, 'banderas', iso + '.svg'), 'image/svg+xml'); });
 const f = n => b64(path.join(DAT, 'fuentes', n), 'font/woff2');

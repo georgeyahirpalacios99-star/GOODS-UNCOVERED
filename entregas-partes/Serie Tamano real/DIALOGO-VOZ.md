@@ -82,3 +82,19 @@ Misma configuración (Eleven v3, la voz de los otros Shorts: Mark – Natural Co
 ```
 [curious] ¿Cuántas Españas caben en los países gigantes? Groenlandia parece enorme… pero solo cuatro. [pause] India: seis y media. [pause] Australia: quince. [pause] Brasil: diecisiete. [pause] China: diecinueve. [pause] Estados Unidos: también diecinueve. [pause] Canadá: casi veinte. [pause] Rusia: ¡treinta y cuatro! [pause] [dramatic] ¿Y el Vaticano en España? [shouting] ¡Más de UN MILLÓN!
 ```
+
+---
+
+# Tanda 3 · 13,6 s, 4 rondas (misma configuración que tamano-01 a 04)
+
+Archivos: `voz-tamano-07.mp3` y `voz-tamano-08.mp3`.
+
+## tamano-07 · ¿Cuántas Honduras caben en México?
+```
+[excited] ¿Cuántas Honduras caben en México? Diecisiete y media. [pause] Guatemala: cinco El Salvador. [pause] Colombia: quince Panamás. [pause] [dramatic] ¿Y el Vaticano en Argentina? [shouting] ¡Más de SEIS MILLONES!
+```
+
+## tamano-08 · ¿Cuántas Cubas caben en México?
+```
+[excited] ¿Cuántas Cubas caben en México? Casi dieciocho. [pause] Venezuela: casi diecinueve Repúblicas Dominicanas. [pause] Colombia: cuatro Ecuadores. [pause] [dramatic] ¿Y Jamaica en Brasil? [shouting] ¡Setecientas setenta y cinco!
+```
