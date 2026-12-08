@@ -15,7 +15,7 @@ Horario: 2 por día, 1:30 p. m. y 7:30 p. m. (hora de México, -06:00). Canal UC
 | 9 | Duelo 5 México vs Indonesia | b24c593a-c821-49c3-8f40-b9d9bba85147 | 12-07 18:55 (subido ya) | 12-06 | 05cb3fe5-64b1-4924-b972-6289aacfbe78 | público (youtu.be/hatzw_uHDec) |
 | 10 | Duelo 6 Argentina vs India | 7c62da0b-d80f-4bfe-9e78-da662bac0337 | — | — | | cancelado: reemplazado por Tamaño real |
 | 11 | Duelo 7 Brasil vs EE. UU. | 1e7646ba-c54b-4b11-aa7d-7befe4fd71c5 | — | — | | cancelado: reemplazado por Tamaño real |
-| 12 | tamano-05 Tu país en EE. UU. (30 s) | entregas-partes/Serie Tamano real/tamano-05.mp4 | lo sube George | — | — | entregado a George |
+| 12 | tamano-05 Tu país en EE. UU. (30 s) | entregas-partes/Serie Tamano real/tamano-05.mp4 | 12-08 02:05 (en cuanto vidIQ deja subir, público inmediato) | — | — | versión con voz pendiente de subir |
 | 13 | tamano-06 Españas en gigantes (30 s) | eccbae06-bb6c-4613-997c-402619b47a0d | 2026-12-07 16:30 | 12-07 | 4ffb35d4-d3df-4636-9cca-0886b035e27c | público (youtu.be/4ziGCUmwVcQ) |
 | 14 | tamano-07 Honduras en México | c3fecb96-8b85-4444-a3a3-53ea9a19f0bb | 12-07 18:55 (subido ya) | 12-07 | eb6c8e0e-542e-4099-981d-d171eebcee4b | público (youtu.be/RlHvX0wD15U) |
 | 15 | tamano-08 Cubas en México | b0fa3e6f-706e-4b5b-9043-11be59e3f08f | 12-07 18:55 (subido ya) | 12-07 | 81909b0a-21e6-459c-bd6c-3b67f390466e | público (youtu.be/4nJFPPODNyM) |
@@ -23,3 +23,5 @@ Horario: 2 por día, 1:30 p. m. y 7:30 p. m. (hora de México, -06:00). Canal UC
 Textos: `entregas-partes/Serie Que pais es mas grande/PUBLICACION.md` y `entregas-partes/Serie Tamano real/PUBLICACION.md`.
 
 > 12-08 00:55Z: George pidió "ya no programes, sube todos ahora". tamano-04, Duelo 5, tamano-07 y tamano-08 pasados a público con vidIQ. Sin tareas programadas pendientes. tamano-05 lo sube George desde la app (cuota vidIQ agotada hasta 08:00Z).
+
+> 12-08 01:05Z, decisión con vistas reales: tamano-06 (sin voz) lleva 938 vistas a 469/h, así que se queda como está y la versión con voz NO se sube (competiría contra sí misma). tamano-05 con voz se sube a las 08:05Z (9:05 en España, que es el primer país del video). 07 y 08 tienen 15 min; las versiones con voz se deciden el 12-09 según sus vistas. Créditos vidIQ: 5.
