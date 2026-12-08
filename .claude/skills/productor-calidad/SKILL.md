@@ -20,6 +20,7 @@ description: Estándar de calidad y flujo de producción OBLIGATORIO para todo e
 ## 2. Producción
 - **Prompts de Flow/Veo/ElevenLabs:** sigue `.claude/skills/prompts-maestros/SKILL.md` (ficha de toma, fórmula por herramienta, bloques fijos, revisión, tabla de arreglos).
 - **Reparto de trabajo con Flow:** Flow hace **fondos, escenas realistas y clips sin personajes**; los **personajes que hablan se animan por código** para que sean siempre idénticos y muevan la boca con la voz.
+- **REGLA DE GEORGE (12-08): todo video lleva VOZ narrada.** Nada se sube solo con música. Si falta la voz, se entregan los prompts de ElevenLabs y el video no se publica hasta tenerla.
 - **Voz:** guion escrito para el oído (números en letras, frases cortas, una idea por frase), en bloques para ElevenLabs. Sin voz real de nadie.
 - **Sonido:** música y efectos **sintetizados** (sin derechos), voz al frente, mezcla a **−14 LUFS**.
 - **Miniatura:** formato único en `plantillas/miniatura-mapa/LEEME.md` para el canal de mapas; para un canal nuevo se define un formato propio y se guarda igual.
@@ -38,7 +39,7 @@ description: Estándar de calidad y flujo de producción OBLIGATORIO para todo e
 |---|---|---|
 | Mapa 3D con caras (estadio, países) | `motor-3d/` | Estilo del canal: duelos, "¿y si desapareciera?" |
 | Mapa 2D documental | `motor-mapa/` | Historia y geografía |
-| Duelos "¿Qué país es más grande?" | `demos-estilos/` (escena `versus`, `versus.json`) | Shorts sin voz, en serie |
+| Duelos "¿Qué país es más grande?" (2.0) | `motor-tamano/` (ids `duelo-01`…`07` en `series.json`) | Con voz; formato Tamaño real. La versión vieja de `demos-estilos/` ya no se usa |
 | Quiz, carrera de datos, escala 3D, explicador 2D, texto cinético, física | `demos-estilos/estilos.js` | Shorts virales de cualquier tema |
 | Órganos que hablan | `organos/` (motor 2D, voces, sonido) | Canal de salud/cuerpo humano, ES e EN |
 | Documental de océano (canal en inglés, tipo Depth Theory con identidad propia) | `oceano/00-CONCEPTO-Y-EPISODIO-1.md` | Animales marinos: medidor de profundidad, escala 3D, mapas, fichas |

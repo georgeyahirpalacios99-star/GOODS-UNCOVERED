@@ -31,7 +31,11 @@
   "HND": 112090,
   "PAN": 75420,
   "DOM": 48670,
-  "JAM": 10991
+  "JAM": 10991,
+  "PRY": 406752,
+  "EGY": 1001450,
+  "BOL": 1098581,
+  "IDN": 1904569
  },
  "iso": {
   "ESP": "es",
@@ -64,7 +68,11 @@
   "HND": "hn",
   "PAN": "pa",
   "DOM": "do",
-  "JAM": "jm"
+  "JAM": "jm",
+  "PRY": "py",
+  "EGY": "eg",
+  "BOL": "bo",
+  "IDN": "id"
  },
  "nombre": {
   "ESP": "ESPAÑA",
@@ -97,7 +105,11 @@
   "HND": "HONDURAS",
   "PAN": "PANAMÁ",
   "DOM": "REP. DOMINICANA",
-  "JAM": "JAMAICA"
+  "JAM": "JAMAICA",
+  "PRY": "PARAGUAY",
+  "EGY": "EGIPTO",
+  "BOL": "BOLIVIA",
+  "IDN": "INDONESIA"
  },
  "shorts": [
   {
@@ -415,6 +427,272 @@
     0.7
    ],
    "titulo": "¿Cuántas CUBAS caben en México? 🇨🇺 Tamaño real #shorts"
+  },
+  {
+   "id": "duelo-01",
+   "gancho": [
+    "¿GROENLANDIA",
+    "O MÉXICO?"
+   ],
+   "rondas": [
+    [
+     "GRL",
+     "MEX"
+    ],
+    [
+     "BRA",
+     "GRL"
+    ],
+    [
+     "USA",
+     "MEX"
+    ],
+    [
+     "GRL",
+     "MCO"
+    ]
+   ],
+   "dur": [
+    3.6,
+    3.2,
+    3.2,
+    3.6
+   ],
+   "t1": [
+    1.2,
+    0.7,
+    0.7,
+    0.7
+   ],
+   "titulo": "¿Groenlandia o México? ¿Cuál es más grande? 🤯 #shorts"
+  },
+  {
+   "id": "duelo-02",
+   "gancho": [
+    "¿ALEMANIA",
+    "O PARAGUAY?"
+   ],
+   "rondas": [
+    [
+     "PRY",
+     "DEU"
+    ],
+    [
+     "BOL",
+     "PRY"
+    ],
+    [
+     "BRA",
+     "DEU"
+    ],
+    [
+     "BOL",
+     "VAT"
+    ]
+   ],
+   "dur": [
+    3.6,
+    3.2,
+    3.2,
+    3.6
+   ],
+   "t1": [
+    1.2,
+    0.7,
+    0.7,
+    0.7
+   ],
+   "titulo": "¿Alemania o Paraguay? Casi nadie acierta 😳 #shorts"
+  },
+  {
+   "id": "duelo-03",
+   "gancho": [
+    "¿EGIPTO",
+    "O BOLIVIA?"
+   ],
+   "rondas": [
+    [
+     "BOL",
+     "EGY"
+    ],
+    [
+     "BRA",
+     "BOL"
+    ],
+    [
+     "ARG",
+     "EGY"
+    ],
+    [
+     "EGY",
+     "VAT"
+    ]
+   ],
+   "dur": [
+    3.6,
+    3.2,
+    3.2,
+    3.6
+   ],
+   "t1": [
+    1.2,
+    0.7,
+    0.7,
+    0.7
+   ],
+   "titulo": "¿Egipto o Bolivia? ¿Cuál es más grande? 🌎 #shorts"
+  },
+  {
+   "id": "duelo-04",
+   "gancho": [
+    "¿COLOMBIA",
+    "O PERÚ?"
+   ],
+   "rondas": [
+    [
+     "PER",
+     "COL"
+    ],
+    [
+     "PER",
+     "ECU"
+    ],
+    [
+     "BRA",
+     "COL"
+    ],
+    [
+     "COL",
+     "VAT"
+    ]
+   ],
+   "dur": [
+    3.6,
+    3.2,
+    3.2,
+    3.6
+   ],
+   "t1": [
+    1.2,
+    0.7,
+    0.7,
+    0.7
+   ],
+   "titulo": "¿Colombia o Perú? Te cabe uno dentro del otro 🇨🇴🇵🇪 #shorts"
+  },
+  {
+   "id": "duelo-05",
+   "gancho": [
+    "¿MÉXICO",
+    "O INDONESIA?"
+   ],
+   "rondas": [
+    [
+     "MEX",
+     "IDN"
+    ],
+    [
+     "USA",
+     "IDN"
+    ],
+    [
+     "IDN",
+     "JPN"
+    ],
+    [
+     "MEX",
+     "VAT"
+    ]
+   ],
+   "dur": [
+    3.6,
+    3.2,
+    3.2,
+    3.6
+   ],
+   "t1": [
+    1.2,
+    0.7,
+    0.7,
+    0.7
+   ],
+   "titulo": "¿México o Indonesia? Por muy poco 🤯 #shorts"
+  },
+  {
+   "id": "duelo-06",
+   "gancho": [
+    "¿ARGENTINA",
+    "O INDIA?"
+   ],
+   "rondas": [
+    [
+     "IND",
+     "ARG"
+    ],
+    [
+     "ARG",
+     "ESP"
+    ],
+    [
+     "RUS",
+     "IND"
+    ],
+    [
+     "IND",
+     "MCO"
+    ]
+   ],
+   "dur": [
+    3.6,
+    3.2,
+    3.2,
+    3.6
+   ],
+   "t1": [
+    1.2,
+    0.7,
+    0.7,
+    0.7
+   ],
+   "titulo": "¿Argentina o India? El mapa engaña otra vez 😳 #shorts"
+  },
+  {
+   "id": "duelo-07",
+   "gancho": [
+    "¿BRASIL O",
+    "ESTADOS UNIDOS?"
+   ],
+   "rondas": [
+    [
+     "USA",
+     "BRA"
+    ],
+    [
+     "BRA",
+     "MEX"
+    ],
+    [
+     "RUS",
+     "USA"
+    ],
+    [
+     "BRA",
+     "MCO"
+    ]
+   ],
+   "dur": [
+    3.6,
+    3.2,
+    3.2,
+    3.6
+   ],
+   "t1": [
+    1.2,
+    0.7,
+    0.7,
+    0.7
+   ],
+   "titulo": "¿Brasil o Estados Unidos? Depende de Alaska 👀 #shorts"
   }
  ]
 }
