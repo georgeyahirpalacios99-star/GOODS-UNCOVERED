@@ -1,0 +1,15 @@
+{
+ "titulo": ["TUS ÓRGANOS", "CUANDO TOMAS CAFÉ"],
+ "fuentes": "Cafeína: bloquea los receptores de adenosina (señal de cansancio); efecto a los 15–45 min; vida media ~5 h en adultos; estimula el ácido gástrico y sube un poco el pulso. (FDA, NIH/MedlinePlus, Harvard Health)",
+ "lineas": [
+  {"quien": "estomago", "emo": "susto", "texto": "¡Alerta! Acaba de bajar un café negro… ¡y viene caliente!"},
+  {"quien": "cerebro", "emo": "normal", "texto": "Tranquilos. Aquí nadie tiene sueño… ¿verdad?"},
+  {"rotulo": "20 MINUTOS DESPUÉS"},
+  {"quien": "corazon", "emo": "duda", "texto": "Oigan… ¿por qué estoy latiendo más rápido?"},
+  {"quien": "cerebro", "emo": "feliz", "texto": "¡Porque la cafeína tapó mis sensores de cansancio! ¡Ya no siento nada de sueño!"},
+  {"quien": "estomago", "emo": "enojo", "texto": "Y a mí me hizo soltar más ácido. Gracias, ¿eh?"},
+  {"quien": "cerebro", "emo": "duda", "texto": "El problema: en cinco horas todavía voy a tener la mitad."},
+  {"quien": "corazon", "emo": "susto", "texto": "¿Cinco horas? ¡Si son las once de la noche!"}
+ ],
+ "cierre": "¿CUÁNTOS CAFÉS TOMAS AL DÍA?"
+}
